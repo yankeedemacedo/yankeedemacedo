@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#404E3B"/><text x="32" y="43" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="0.5" fill="#E6E6E6" text-anchor="middle">YM</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="8" fill="#09090B"/>
+  <g transform="translate(8 8)" fill="#FF5500">
+    <path d="M4 5l15 5.4L24 5l5 5.4L44 5l-5.6 19.4L24 44 9.6 24.4 4 5Z" opacity=".16"/>
+    <path d="M4 5l15 5.4L9.6 24.4 4 5Z" opacity=".62"/>
+    <path d="M44 5l-15 5.4 9.4 14L44 5Z" opacity=".62"/>
+    <path d="M9.6 24.4 24 44l14.4-19.6L24 18.5 9.6 24.4Z" opacity=".92"/>
+    <path d="M24 18.5 19 24.2 24 34l5-9.8-5-5.7Z" opacity=".5"/>
+    <path d="M19.2 24.3 24 28.1l4.8-3.8-4.8-3.2-4.8 3.2Z" fill="#09090B" opacity=".9"/>
+  </g>
+</svg>

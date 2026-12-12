@@ -1,27 +1,38 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>404 — Yankee de Macedo</title>
+    <meta name="theme-color" content="#09090B" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <meta name="theme-color" content="#E6E6E6" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="page-shell">
-      <main class="wrap" style="text-align: center; padding: 10rem 0">
-        <p class="section-label" style="justify-content: center">Erro 404</p>
-        <h1 style="font-size: clamp(4rem, 12vw, 8rem); font-weight: 800">404</h1>
-        <p style="color: var(--silver)">Esta página não consta no arquivo.</p>
-        <p style="margin-top: 2rem"><a class="btn-ghost" href="index.html">Voltar ao início</a></p>
-      </main>
-    </div>
+    <svg class="svg-defs" aria-hidden="true" focusable="false">
+      <symbol id="fox-mark" viewBox="0 0 48 48">
+        <path d="M4 5l15 5.4L24 5l5 5.4L44 5l-5.6 19.4L24 44 9.6 24.4 4 5Z" fill="currentColor" opacity=".16" />
+        <path d="M4 5l15 5.4L9.6 24.4 4 5Z" fill="currentColor" opacity=".62" />
+        <path d="M44 5l-15 5.4 9.4 14L44 5Z" fill="currentColor" opacity=".62" />
+        <path d="M9.6 24.4 24 44l14.4-19.6L24 18.5 9.6 24.4Z" fill="currentColor" opacity=".92" />
+        <path d="M24 18.5 19 24.2 24 34l5-9.8-5-5.7Z" fill="currentColor" opacity=".5" />
+        <path d="M19.2 24.3 24 28.1l4.8-3.8-4.8-3.2-4.8 3.2Z" fill="#09090B" opacity=".9" />
+      </symbol>
+    </svg>
+
+    <main class="wrap error-page" id="conteudo">
+      <svg class="fox" viewBox="0 0 48 48" aria-hidden="true"><use href="#fox-mark"></use></svg>
+      <p class="eyebrow">Arquivo // Erro 404</p>
+      <h1 class="error-code">404</h1>
+      <p>Esta página não consta no arquivo.</p>
+      <a class="btn btn-primary" href="index.html">Voltar ao portfólio IA</a>
+    </main>
   </body>
 </html>

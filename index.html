@@ -1,180 +1,494 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Yankee de Macedo — Estudante de Computação</title>
+    <title>Yankee de Macedo — IA &amp; Sistemas Inteligentes</title>
+    <meta
+      name="description"
+      content="Portfólio de Yankee de Macedo, estudante de Inteligência Artificial e Engenharia da Computação na UFRN. Pesquisa e desenvolvimento com LLMs, RAG, agentes autônomos e visão de futuro em IA embarcada e IoT."
+    />
+    <meta name="theme-color" content="#09090B" />
+    <meta property="og:title" content="Yankee de Macedo — IA & Sistemas Inteligentes" />
+    <meta
+      property="og:description"
+      content="IA Generativa, LLMs, agentes autônomos e a próxima fronteira: IoT e sistemas embarcados."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://yankeedemacedo.tech/assets/img/yankee-ai-fox.webp" />
+    <meta
+      property="og:image:alt"
+      content="Retrato de Yankee de Macedo com a identidade visual da raposa"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://yankeedemacedo.tech/" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <meta
-      name="description"
-      content="Portfólio de estudos e projetos de Yankee de Macedo, estudante de Engenharia da Computação na UFRN. Sistemas web, backend e arquitetura. Natal-RN."
+    <link
+      rel="preload"
+      as="image"
+      href="assets/img/yankee-ai-fox-600.webp"
+      imagesrcset="assets/img/yankee-ai-fox-600.webp 600w, assets/img/yankee-ai-fox.webp 1200w"
+      imagesizes="(max-width: 900px) 86vw, 430px"
+      type="image/webp"
     />
-    <meta name="theme-color" content="#E6E6E6" />
-    <meta property="og:title" content="Yankee de Macedo — Estudante de Computação" />
-    <meta property="og:description" content="Projetos de estudo em sistemas web, backend e arquitetura de software." />
-    <meta property="og:type" content="website" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="stylesheet" href="styles.css" />
-    <noscript><style>[data-reveal] { opacity: 1 !important; transform: none !important; }</style></noscript>
+    <noscript><style>[data-reveal] { opacity: 1 !important; transform: none !important; } .meter-fill { width: var(--progress) !important; }</style></noscript>
   </head>
   <body>
+    <svg class="svg-defs" aria-hidden="true" focusable="false">
+      <symbol id="fox-mark" viewBox="0 0 48 48">
+        <path d="M4 5l15 5.4L24 5l5 5.4L44 5l-5.6 19.4L24 44 9.6 24.4 4 5Z" fill="currentColor" opacity=".16" />
+        <path d="M4 5l15 5.4L9.6 24.4 4 5Z" fill="currentColor" opacity=".62" />
+        <path d="M44 5l-15 5.4 9.4 14L44 5Z" fill="currentColor" opacity=".62" />
+        <path d="M9.6 24.4 24 44l14.4-19.6L24 18.5 9.6 24.4Z" fill="currentColor" opacity=".92" />
+        <path d="M24 18.5 19 24.2 24 34l5-9.8-5-5.7Z" fill="currentColor" opacity=".5" />
+        <path d="M19.2 24.3 24 28.1l4.8-3.8-4.8-3.2-4.8 3.2Z" fill="#09090B" opacity=".9" />
+      </symbol>
+      <symbol id="icon-github" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.35.77 1.04.77 2.1 0 1.52-.01 2.75-.01 3.12 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"
+        />
+      </symbol>
+      <symbol id="icon-linkedin" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"
+        />
+      </symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M3 5.5A2.5 2.5 0 0 1 5.5 3h13A2.5 2.5 0 0 1 21 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5v-13Zm2.03-.5L12 11.2 18.97 5H5.03ZM19 7.1l-6.1 5.35a1.4 1.4 0 0 1-1.8 0L5 7.1v11.4a.5.5 0 0 0 .5.5h13a.5.5 0 0 0 .5-.5V7.1Z"
+        />
+      </symbol>
+    </svg>
+
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-    <div class="page-shell">
-      <header class="site-header">
-        <div class="wrap nav-wrap">
-          <a href="index.html" class="brand" aria-label="Yankee de Macedo — início">
-            <span class="brand-mark" aria-hidden="true">YM</span>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a href="index.html" class="brand" aria-label="Yankee de Macedo — início">
+          <span class="brand-mark" aria-hidden="true">
+            <svg class="fox" viewBox="0 0 48 48"><use href="#fox-mark"></use></svg>
+          </span>
+          <span class="brand-text">
             <span class="brand-name">Yankee de Macedo</span>
+            <span class="brand-tag">// AI</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" id="nav-principal" aria-label="Navegação principal">
+          <a href="#inicio" class="is-active" aria-current="location">
+            <span class="nav-num">01</span> <span class="nav-sep">/</span> INÍCIO
           </a>
-          <nav class="main-nav" aria-label="Menu principal">
-            <a href="index.html" class="is-active">Início</a>
-            <a href="about.html">Sobre</a>
-            <a href="projects.html">Projetos</a>
-            <a href="contact.html">Contato</a>
-          </nav>
-          <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile">Menu</button>
-        </div>
-        <div class="wrap">
-          <nav class="mobile-nav" id="menu-mobile" aria-label="Menu mobile">
-            <a href="index.html">Início</a>
-            <a href="about.html">Sobre</a>
-            <a href="projects.html">Projetos</a>
-            <a href="contact.html">Contato</a>
-          </nav>
-        </div>
-      </header>
+          <a href="#metas">
+            <span class="nav-num">02</span> <span class="nav-sep">/</span> METAS
+          </a>
+          <a href="#trajetoria">
+            <span class="nav-num">03</span> <span class="nav-sep">/</span> TRAJETÓRIA
+          </a>
+          <a href="projetos-web.html" class="nav-mobile-cta">Projetos Web <span aria-hidden="true">↗</span></a>
+        </nav>
 
-      <main id="conteudo">
-        <section class="hero" id="hero">
-          <div class="wrap">
-            <div class="hero-meta">
-              <span>Natal, RN — 2026</span>
-            </div>
+        <div class="header-actions">
+          <a class="btn btn-outline btn-sm header-cta" href="projetos-web.html">
+            Projetos Web <span class="btn-arrow" aria-hidden="true">↗</span>
+          </a>
+          <button
+            class="nav-toggle"
+            type="button"
+            data-nav-toggle
+            aria-label="Abrir menu"
+            aria-expanded="false"
+            aria-controls="nav-principal"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+    </header>
 
-            <!-- nome gigante (camada de trás) -->
+    <main id="conteudo">
+      <section class="hero" id="inicio">
+        <div class="wrap hero-grid">
+          <div class="hero-copy" data-reveal>
+            <p class="badge">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              Estudante de Inteligência Artificial // UFRN
+            </p>
+
             <h1 class="hero-title">
-              <span class="hero-line"><span>Yankee</span></span>
-              <span class="hero-line"><span>de Macedo</span></span>
+              <span class="line">Inteligência</span>
+              <span class="line">Artificial <span class="amp">&amp;</span></span>
+              <span class="line"><span class="outline">Sistemas</span></span>
+              <span class="line">Inteligentes.</span>
             </h1>
 
-            <!-- fotos recortadas: absolute, por cima do texto (efeito 3D) -->
-            <div class="hero-figure" aria-hidden="true">
-              <div class="hero-photo-stack">
-                <img src="public/foto_perfil_semfundo.webp" alt="" class="is-on" loading="eager" fetchpriority="high" decoding="async" width="1249" height="1249" />
-                <img src="public/foto_perfil_3d-semfundo.webp" alt="" loading="lazy" decoding="async" width="1600" height="1600" />
-                <img src="public/foto_perfil_bloco_semfundo.webp" alt="" loading="lazy" decoding="async" width="1600" height="1600" />
-                <img src="public/foto_perfil_papel_semfundo.webp" alt="" loading="lazy" decoding="async" width="1024" height="1024" />
-              </div>
+            <p class="hero-sub">
+              Pesquisa, desenvolvimento e engenharia de soluções com IA Generativa, LLMs e
+              Agentes Autônomos — com visão de futuro para integração com IoT e Sistemas
+              Embarcados.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#metas">
+                Explorar Metas de IA <span class="btn-arrow" aria-hidden="true">↓</span>
+              </a>
+              <nav class="social-links" aria-label="Links sociais">
+                <a
+                  class="icon-btn"
+                  href="https://github.com/yankeedemacedo"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="GitHub de Yankee de Macedo"
+                  title="GitHub"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-github"></use></svg>
+                </a>
+                <a
+                  class="icon-btn"
+                  href="https://www.linkedin.com/in/yankeedemacedo/"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="LinkedIn de Yankee de Macedo"
+                  title="LinkedIn"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-linkedin"></use></svg>
+                </a>
+              </nav>
             </div>
 
-            <div class="hero-bottom">
-              <p class="hero-role">Estudante de Computação · Sistemas web e arquitetura de software</p>
-              <p class="hero-note">Também estudo inteligência artificial como parte da computação.</p>
-            </div>
-
-            <div class="hero-contact" data-reveal>
-              <a href="mailto:yankeemauricio2@gmail.com">yankeemauricio2@gmail.com</a>
-              <a href="https://www.linkedin.com/in/yankeedemacedo/" target="_blank" rel="noreferrer">LinkedIn</a>
-              <a href="https://github.com/yankeedemacedo" target="_blank" rel="noreferrer">GitHub</a>
+            <div class="hero-coords" aria-hidden="true">
+              <span>Natal, RN — Brasil</span>
+              <span>5.79°S / 35.21°W</span>
+              <span>UFRN // Eng. da Computação</span>
             </div>
           </div>
-        </section>
 
-        <section class="section" id="manifesto">
-          <div class="wrap">
-            <p class="section-label">01 / Sobre o que faço</p>
-            <div class="manifesto" data-reveal>
-              <p>
-                Gosto de <strong>organizar software para que ele funcione bem</strong>:
-                dados modelados com cuidado, regras de negócio no backend
-                <span class="faint">e APIs que o frontend consome sem dificuldade.</span>
+          <div class="hero-visual" data-reveal style="--delay: 140ms">
+            <svg class="fox hero-fox-watermark" viewBox="0 0 48 48" aria-hidden="true">
+              <use href="#fox-mark"></use>
+            </svg>
+
+            <div class="portrait-frame">
+              <div class="portrait">
+                <picture>
+                  <source
+                    type="image/webp"
+                    srcset="assets/img/yankee-ai-fox-600.webp 600w, assets/img/yankee-ai-fox.webp 1200w"
+                    sizes="(max-width: 900px) 86vw, 430px"
+                  />
+                  <img
+                    src="assets/img/yankee-ai-fox.png"
+                    alt="Retrato de Yankee de Macedo integrado à identidade visual geométrica da raposa"
+                    width="1728"
+                    height="2304"
+                    loading="eager"
+                    fetchpriority="high"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+
+              <span class="hud-corner tl" aria-hidden="true"></span>
+              <span class="hud-corner tr" aria-hidden="true"></span>
+              <span class="hud-corner bl" aria-hidden="true"></span>
+              <span class="hud-corner br" aria-hidden="true"></span>
+
+              <span class="hud-axis hud-axis-x" aria-hidden="true"></span>
+              <span class="hud-axis hud-axis-y" aria-hidden="true"></span>
+              <span class="hud-target" aria-hidden="true"></span>
+              <span class="hud-scan" aria-hidden="true"></span>
+
+              <span class="hud-tag hud-tag--top">Subject // Yankee</span>
+              <span class="hud-tag hud-tag--bottom">
+                <span class="pulse-dot" aria-hidden="true"></span> AI Research // Active
+              </span>
+              <span class="hud-vertical" aria-hidden="true">UFRN // 2026</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="wrap hero-foot" aria-hidden="true">
+          <span>Scroll to explore</span>
+          <span class="line"></span>
+          <svg class="fox fox-xs" viewBox="0 0 48 48"><use href="#fox-mark"></use></svg>
+          <span>AI // Systems</span>
+        </div>
+      </section>
+
+      <section class="section" id="metas">
+        <div class="wrap">
+          <header class="section-head" data-reveal>
+            <span class="section-index" aria-hidden="true">02</span>
+            <div>
+              <p class="eyebrow">02 / Metas de Habilidades</p>
+              <h2>O stack que estou construindo.</h2>
+              <p class="section-lead">
+                Competências estratégicas em desenvolvimento alinhadas às demandas atuais do
+                mercado de IA.
               </p>
             </div>
-            <dl class="facts" data-reveal>
-              <div><dt>Base</dt><dd>Centro de Tecnologia — UFRN, Natal-RN</dd></div>
-              <div><dt>Trabalho atual</dt><dd>Boreas — manutenção de climatização</dd></div>
-              <div><dt>Materiais</dt><dd>Python · Django · Node.js · Next.js</dd></div>
-            </dl>
-          </div>
-        </section>
+            <span class="section-status">5 frentes // em progresso</span>
+          </header>
 
-        <section class="section" id="arquivo">
-          <div class="wrap">
-            <p class="section-label">02 / Projetos</p>
-            <div class="archive" data-reveal>
-              <a class="work-row" href="projects.html#agendia" data-parallax>
-                <span class="idx">01</span>
-                <div>
-                  <h3><span class="u">Agendia</span></h3>
-                  <p class="desc">Plataforma de eventos: catálogo, inscrição em 1-clique, QR e certificados.</p>
-                </div>
-                <span class="tags">Node.js · REST</span>
-                <span class="yr">SaaS</span>
-              </a>
-              <a class="work-row" href="projects.html#ctrlx" data-parallax>
-                <span class="idx">02</span>
-                <div>
-                  <h3><span class="u">CtrlX</span></h3>
-                  <p class="desc">Workstation de estudo: Spaces, Modo Foco e fichas Zettelkasten.</p>
-                </div>
-                <span class="tags">Estudo · Foco</span>
-                <span class="yr">Web app</span>
-              </a>
-              <a class="work-row" href="projects.html#fiz" data-parallax>
-                <span class="idx">03</span>
-                <div>
-                  <h3><span class="u">Fiz</span></h3>
-                  <p class="desc">Task manager local-first: offline, PWA e sincronia opcional.</p>
-                </div>
-                <span class="tags">PWA · Offline</span>
-                <span class="yr">Local-first</span>
-              </a>
-              <a class="work-row" href="projects.html#boreas" data-parallax>
-                <span class="idx">04</span>
-                <div>
-                  <h3><span class="u">Boreas</span></h3>
-                  <p class="desc">Sistema institucional da UFRN para gestão de manutenções de ar-condicionado.</p>
-                </div>
-                <span class="tags">Django · Python</span>
-                <span class="yr">UFRN</span>
-              </a>
-              <a class="work-row" href="projects.html#ia" data-parallax>
-                <span class="idx">05</span>
-                <div>
-                  <h3><span class="u">Estudos de IA</span></h3>
-                  <p class="desc">Começando a estudar LLMs, prompts, agentes e automação.</p>
-                </div>
-                <span class="tags">Em estudo</span>
-                <span class="yr">Iniciando</span>
-              </a>
-            </div>
-          </div>
-        </section>
-
-        <footer class="footer">
-          <div class="wrap">
-            <p class="section-label" data-reveal>03 / Contato</p>
-            <div data-reveal>
-              <a class="footer-mail" href="mailto:yankeemauricio2@gmail.com">yankeemauricio2@gmail.com</a>
-              <div class="footer-links">
-                <a class="btn-ghost" href="https://www.linkedin.com/in/yankeedemacedo/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-                <a class="btn-ghost" href="https://github.com/yankeedemacedo" target="_blank" rel="noreferrer">GitHub ↗</a>
-                <a class="btn-ghost" href="about.html">Sobre →</a>
+          <div class="goals-grid">
+            <article class="goal-card" data-goal data-reveal style="--progress: 78%">
+              <div class="goal-top">
+                <span class="goal-num">01 //</span>
+                <span class="status-pill">Em Prática Ativa</span>
               </div>
-            </div>
-            <div class="footer-base">
-              <span>© <span data-year>2026</span> Yankee de Macedo</span>
-              <span>HTML · CSS · JS puros — GitHub Pages</span>
-            </div>
+              <h3>Engenharia de LLMs &amp; RAG</h3>
+              <p>
+                Pipelines de busca semântica, recuperação de contexto e aplicações baseadas em
+                grandes modelos de linguagem.
+              </p>
+              <div class="chips">
+                <span>Python</span>
+                <span>LangChain</span>
+                <span>ChromaDB / Qdrant</span>
+                <span>Prompt Engineering</span>
+              </div>
+              <div class="goal-meter">
+                <div class="meter-head">
+                  <span>Meta atual</span>
+                  <span class="meter-value">78%</span>
+                </div>
+                <div
+                  class="meter"
+                  role="progressbar"
+                  aria-label="Progresso em Engenharia de LLMs e RAG"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="78"
+                >
+                  <span class="meter-fill"></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="goal-card" data-goal data-reveal style="--progress: 64%; --delay: 70ms">
+              <div class="goal-top">
+                <span class="goal-num">02 //</span>
+                <span class="status-pill">Em Desenvolvimento</span>
+              </div>
+              <h3>Agentes Autônomos &amp; Orquestração</h3>
+              <p>
+                Fluxos autônomos capazes de raciocinar, tomar decisões e executar tarefas
+                integradas.
+              </p>
+              <div class="chips">
+                <span>Multi-Agent Systems</span>
+                <span>Tool Calling</span>
+                <span>Asyncio</span>
+                <span>APIs</span>
+              </div>
+              <div class="goal-meter">
+                <div class="meter-head">
+                  <span>Meta atual</span>
+                  <span class="meter-value">64%</span>
+                </div>
+                <div
+                  class="meter"
+                  role="progressbar"
+                  aria-label="Progresso em Agentes Autônomos e Orquestração"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="64"
+                >
+                  <span class="meter-fill"></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="goal-card" data-goal data-reveal style="--progress: 58%; --delay: 120ms">
+              <div class="goal-top">
+                <span class="goal-num">03 //</span>
+                <span class="status-pill">Estudo Contínuo</span>
+              </div>
+              <h3>Machine Learning &amp; Deep Learning</h3>
+              <p>
+                Fundamentos matemáticos, treinamento, validação e otimização de modelos
+                preditivos e neurais.
+              </p>
+              <div class="chips">
+                <span>PyTorch</span>
+                <span>Scikit-Learn</span>
+                <span>Redes Neurais</span>
+                <span>Análise de Dados</span>
+              </div>
+              <div class="goal-meter">
+                <div class="meter-head">
+                  <span>Meta atual</span>
+                  <span class="meter-value">58%</span>
+                </div>
+                <div
+                  class="meter"
+                  role="progressbar"
+                  aria-label="Progresso em Machine Learning e Deep Learning"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="58"
+                >
+                  <span class="meter-fill"></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="goal-card" data-goal data-reveal style="--progress: 46%; --delay: 170ms">
+              <div class="goal-top">
+                <span class="goal-num">04 //</span>
+                <span class="status-pill">Em Evolução</span>
+              </div>
+              <h3>MLOps &amp; Backend para IA</h3>
+              <p>
+                APIs assíncronas, validação de dados e disponibilização escalável de modelos em
+                produção.
+              </p>
+              <div class="chips">
+                <span>FastAPI</span>
+                <span>Pydantic</span>
+                <span>Docker</span>
+                <span>Deploy de Modelos</span>
+              </div>
+              <div class="goal-meter">
+                <div class="meter-head">
+                  <span>Meta atual</span>
+                  <span class="meter-value">46%</span>
+                </div>
+                <div
+                  class="meter"
+                  role="progressbar"
+                  aria-label="Progresso em MLOps e Backend para IA"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="46"
+                >
+                  <span class="meter-fill"></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="goal-card" data-goal data-reveal style="--progress: 24%; --delay: 220ms">
+              <div class="goal-top">
+                <span class="goal-num">05 //</span>
+                <span class="status-pill">Próxima Fronteira</span>
+              </div>
+              <h3>IA Embarcada &amp; IoT</h3>
+              <p>
+                Convergência futura entre modelos de inteligência artificial leves, hardware e
+                sistemas embarcados conectados.
+              </p>
+              <div class="chips">
+                <span>Edge AI</span>
+                <span>C/C++</span>
+                <span>ESP32</span>
+                <span>Sensores &amp; Telemetria</span>
+              </div>
+              <div class="goal-meter">
+                <div class="meter-head">
+                  <span>Meta atual</span>
+                  <span class="meter-value">24%</span>
+                </div>
+                <div
+                  class="meter"
+                  role="progressbar"
+                  aria-label="Progresso em IA Embarcada e IoT"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="24"
+                >
+                  <span class="meter-fill"></span>
+                </div>
+              </div>
+            </article>
           </div>
-        </footer>
-      </main>
-    </div>
+        </div>
+      </section>
+
+      <section class="section" id="trajetoria">
+        <div class="wrap">
+          <header class="section-head" data-reveal>
+            <span class="section-index" aria-hidden="true">03</span>
+            <div>
+              <p class="eyebrow">03 / Trajetória &amp; Visão</p>
+              <h2>Do código à inteligência.</h2>
+            </div>
+          </header>
+
+          <div class="trajectory-panel" data-reveal>
+            <div class="trajectory-copy">
+              <p>
+                Minha jornada na tecnologia começou pelo
+                <strong>Desenvolvimento Web</strong>, construindo sistemas completos e APIs. Foi
+                nesse processo que descobri minha verdadeira afinidade:
+                <span class="hl">Inteligência Artificial</span> — área onde hoje concentro meus
+                estudos, pesquisas e projetos.
+              </p>
+              <p>
+                Nos próximos passos da minha formação em
+                <strong>Engenharia da Computação na UFRN</strong>, em Natal, RN, quero unir a IA
+                ao universo de <strong>IoT e Sistemas Embarcados</strong> — levando inteligência
+                para além da tela, até o hardware e o mundo físico.
+              </p>
+            </div>
+
+            <aside class="trajectory-meta" aria-label="Resumo da trajetória">
+              <div>
+                <span>Base</span>
+                <strong>UFRN — Natal, RN</strong>
+              </div>
+              <div>
+                <span>Foco</span>
+                <strong>IA Generativa · LLMs · Agentes</strong>
+              </div>
+              <div>
+                <span>Horizonte</span>
+                <strong>Edge AI · IoT · Embarcados</strong>
+              </div>
+            </aside>
+          </div>
+
+          <div class="status-line" data-reveal>
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Natal, RN — Brasil // Aberto a pesquisa, estágios e projetos em IA
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div class="footer-brand">
+          <svg class="fox fox-sm" viewBox="0 0 48 48" aria-hidden="true"><use href="#fox-mark"></use></svg>
+          <p>Yankee de Macedo <span>AI // Systems</span></p>
+        </div>
+
+        <nav class="footer-links" aria-label="Links de contato">
+          <a href="mailto:yankeemauricio2@gmail.com">E-mail</a>
+          <a href="https://github.com/yankeedemacedo" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/yankeedemacedo/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="projetos-web.html">Projetos Web ↗</a>
+        </nav>
+
+        <div class="footer-base">
+          <span>© <span data-year>2026</span> Yankee de Macedo</span>
+          <span>HTML / CSS / JS — GitHub Pages</span>
+        </div>
+      </div>
+
+      <svg class="fox footer-watermark" viewBox="0 0 48 48" aria-hidden="true">
+        <use href="#fox-mark"></use>
+      </svg>
+    </footer>
+
     <script src="script.js"></script>
   </body>
 </html>

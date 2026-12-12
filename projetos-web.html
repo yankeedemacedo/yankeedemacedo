@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arquivo // Projetos Web — Yankee de Macedo</title>
+    <meta
+      name="description"
+      content="Arquivo de projetos web de Yankee de Macedo: Agendia, CtrlX, Fiz, Boreas e repositórios de estudo em Node.js, TypeScript, Python e C."
+    />
+    <meta name="theme-color" content="#09090B" />
+    <meta property="og:title" content="Arquivo // Projetos Web — Yankee de Macedo" />
+    <meta
+      property="og:description"
+      content="Soluções e aplicações web desenvolvidas durante minha base em engenharia de software fullstack."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://yankeedemacedo.tech/public/agendia-desktop.png" />
+    <meta property="og:image:alt" content="Interface da plataforma Agendia" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://yankeedemacedo.tech/projetos-web.html" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <noscript><style>[data-reveal] { opacity: 1 !important; transform: none !important; }</style></noscript>
+  </head>
+  <body>
+    <svg class="svg-defs" aria-hidden="true" focusable="false">
+      <symbol id="fox-mark" viewBox="0 0 48 48">
+        <path d="M4 5l15 5.4L24 5l5 5.4L44 5l-5.6 19.4L24 44 9.6 24.4 4 5Z" fill="currentColor" opacity=".16" />
+        <path d="M4 5l15 5.4L9.6 24.4 4 5Z" fill="currentColor" opacity=".62" />
+        <path d="M44 5l-15 5.4 9.4 14L44 5Z" fill="currentColor" opacity=".62" />
+        <path d="M9.6 24.4 24 44l14.4-19.6L24 18.5 9.6 24.4Z" fill="currentColor" opacity=".92" />
+        <path d="M24 18.5 19 24.2 24 34l5-9.8-5-5.7Z" fill="currentColor" opacity=".5" />
+        <path d="M19.2 24.3 24 28.1l4.8-3.8-4.8-3.2-4.8 3.2Z" fill="#09090B" opacity=".9" />
+      </symbol>
+      <symbol id="icon-github" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.35.77 1.04.77 2.1 0 1.52-.01 2.75-.01 3.12 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"
+        />
+      </symbol>
+      <symbol id="icon-linkedin" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"
+        />
+      </symbol>
+    </svg>
+
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner header-inner--simple">
+        <a href="index.html" class="brand" aria-label="Yankee de Macedo — início">
+          <span class="brand-mark" aria-hidden="true">
+            <svg class="fox" viewBox="0 0 48 48"><use href="#fox-mark"></use></svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Yankee de Macedo</span>
+            <span class="brand-tag">// AI</span>
+          </span>
+        </a>
+
+        <div class="header-actions">
+          <a class="btn btn-outline btn-sm" href="index.html">
+            <span class="btn-arrow" aria-hidden="true">←</span>
+            <span class="back-long">Voltar para Portfólio IA</span>
+            <span class="back-short">Portfólio IA</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="archive-hero">
+        <svg class="fox fox-watermark" viewBox="0 0 48 48" aria-hidden="true">
+          <use href="#fox-mark"></use>
+        </svg>
+
+        <div class="wrap">
+          <p class="eyebrow" data-reveal>Arquivo / 11 projetos</p>
+          <h1 class="archive-title" data-reveal>
+            Arquivo <span class="slash">//</span> <br />Projetos Web
+          </h1>
+          <p class="archive-lead" data-reveal>
+            Soluções e aplicações web desenvolvidas durante minha base em engenharia de software
+            fullstack.
+          </p>
+          <div class="archive-meta" data-reveal aria-hidden="true">
+            <span>Fullstack // Web</span>
+            <span>04 sistemas em destaque</span>
+            <span>07 repositórios de estudo</span>
+            <span>Natal, RN — Brasil</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section archive-section">
+        <div class="wrap">
+          <div class="archive-group">
+            <div class="archive-group-head" data-reveal>
+              <h2 class="mono" id="sistemas-title">01 / Sistemas em destaque</h2>
+              <span class="head-line" aria-hidden="true"></span>
+              <span class="head-count">04 itens</span>
+            </div>
+
+            <div class="project-grid--featured">
+              <article class="project-card" id="agendia" data-reveal>
+                <div class="project-thumb">
+                  <img
+                    src="public/agendia-desktop.png"
+                    alt="Página inicial do Agendia"
+                    width="1280"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="project-index">01</span>
+                </div>
+                <div class="project-body">
+                  <div class="project-heading">
+                    <h3>Agendia</h3>
+                    <span class="project-kind">SaaS</span>
+                  </div>
+                  <p>
+                    Plataforma de eventos com catálogo, inscrição em 1-clique, waitlist, QR,
+                    check-in e certificados.
+                  </p>
+                  <div class="chips">
+                    <span>Node.js</span>
+                    <span>REST</span>
+                    <span>Eventos</span>
+                  </div>
+                  <div class="project-links">
+                    <a
+                      class="link-arrow"
+                      href="https://github.com/yankeedemacedo/agendia"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      Ver código <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="project-card" id="ctrlx" data-reveal style="--delay: 60ms">
+                <div class="project-thumb">
+                  <img
+                    src="public/ctrlx-desktop.png"
+                    alt="Página inicial do CtrlX"
+                    width="1275"
+                    height="802"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="project-index">02</span>
+                </div>
+                <div class="project-body">
+                  <div class="project-heading">
+                    <h3>CtrlX</h3>
+                    <span class="project-kind">Web app</span>
+                  </div>
+                  <p>
+                    Workstation de estudo com Spaces, Modo Foco e fichas Zettelkasten para
+                    organizar conhecimento.
+                  </p>
+                  <div class="chips">
+                    <span>TypeScript</span>
+                    <span>Estudo</span>
+                    <span>Foco</span>
+                  </div>
+                  <div class="project-links">
+                    <a
+                      class="link-arrow"
+                      href="https://github.com/yankeedemacedo/ctrlx"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      Ver código <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="project-card" id="fiz" data-reveal style="--delay: 120ms">
+                <div class="project-thumb">
+                  <img
+                    src="public/fiz-desktop.png"
+                    alt="Aplicação Fiz no desktop"
+                    width="1280"
+                    height="799"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="project-index">03</span>
+                </div>
+                <div class="project-body">
+                  <div class="project-heading">
+                    <h3>Fiz</h3>
+                    <span class="project-kind">Local-first</span>
+                  </div>
+                  <p>
+                    Task manager local-first, offline como PWA e com sincronia opcional entre
+                    dispositivos.
+                  </p>
+                  <div class="chips">
+                    <span>TypeScript</span>
+                    <span>PWA</span>
+                    <span>Offline</span>
+                  </div>
+                  <div class="project-links">
+                    <a
+                      class="link-arrow"
+                      href="https://github.com/yankeedemacedo/fiz"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      Ver código <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="project-card" id="boreas" data-reveal style="--delay: 180ms">
+                <div class="project-thumb is-plate">
+                  <img
+                    src="public/boreas-ufrn.png"
+                    alt="Logotipos do Boreas e da UFRN"
+                    width="1275"
+                    height="649"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="project-index">04</span>
+                </div>
+                <div class="project-body">
+                  <div class="project-heading">
+                    <h3>Boreas</h3>
+                    <span class="project-kind">UFRN / Interno</span>
+                  </div>
+                  <p>
+                    Sistema institucional da UFRN para gestão de manutenções de ar-condicionado,
+                    com modelagem de dados e APIs.
+                  </p>
+                  <div class="chips">
+                    <span>Django</span>
+                    <span>Python</span>
+                    <span>Next.js</span>
+                    <span>UFRN</span>
+                  </div>
+                  <div class="project-links">
+                    <span class="link-disabled">Privado / Interno</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="archive-group">
+            <div class="archive-group-head" data-reveal>
+              <h2 class="mono" id="lab-title">02 / Laboratório de código</h2>
+              <span class="head-line" aria-hidden="true"></span>
+              <span class="head-count">07 repositórios</span>
+            </div>
+
+            <div class="project-grid--lab">
+              <a
+                class="lab-card"
+                href="https://github.com/yankeedemacedo/apisql"
+                target="_blank"
+                rel="noreferrer"
+                data-reveal
+              >
+                <span class="lab-top">
+                  <span class="lab-idx">01 //</span>
+                  <span class="lab-lang">JavaScript</span>
+                </span>
+                <h3>apisql</h3>
+                <p>CRUD + SQL + bibliotecas Node.</p>
+                <span class="lab-go">Abrir repositório <span aria-hidden="true">↗</span></span>
+              </a>
+
+              <a
+                class="lab-card"
+                href="https://github.com/yankeedemacedo/api_simples"
+                target="_blank"
+                rel="noreferrer"
+                data-reveal
+                style="--delay: 40ms"
+              >
+                <span class="lab-top">
+                  <span class="lab-idx">02 //</span>
+                  <span class="lab-lang">JavaScript</span>
+                </span>
+                <h3>api_simples</h3>
+                <p>Primeira API, para testes.</p>
+                <span class="lab-go">Abrir repositório <span aria-hidden="true">↗</span></span>
+              </a>
+
+              <a
+                class="lab-card"
+                href="https://github.com/yankeedemacedo/api_web2"
+                target="_blank"
+                rel="noreferrer"
+                data-reveal
+                style="--delay: 80ms"
+              >
+                <span class="lab-top">
+                  <span class="lab-idx">03 //</span>
+                  <span class="lab-lang">JavaScript</span>
+                </span>
+                <h3>api_web2</h3>
+                <p>Estudo de WEB 2.</p>
+                <span class="lab-go">Abrir repositório <span aria-hidden="true">↗</span></span>
+              </a>
+
+              <a
+                class="lab-card"
+                href="https://github.com/yankeedemacedo/shop"
+                target="_blank"
+                rel="noreferrer"
+                data-reveal
+                style="--delay: 120ms"
+              >
+                <span class="lab-top">
+                  <span class="lab-idx">04 //</span>
+                  <span class="lab-lang">TypeScript</span>
+                </span>
+                <h3>shop</h3>
+                <p>Estudos em TypeScript.</p>
+                <span class="lab-go">Abrir repositório <span aria-hidden="true">↗</span></span>
+              </a>
+
+              <a
+                class="lab-card"
+                href="https://github.com/yankeedemacedo/ponteiros_c"
+                target="_blank"
+                rel="noreferrer"
+                data-reveal
+                style="--delay: 160ms"
+              >
+                <span class="lab-top">
+                  <span class="lab-idx">05 //</span>
+                  <span class="lab-lang">C</span>
+                </span>
+                <h3>ponteiros_c</h3>
+                <p>Ponteiros em C.</p>
+                <span class="lab-go">Abrir repositório <span aria-hidden="true">↗</span></span>
+              </a>
+
+              <a
+                class="lab-card"
+                href="https://github.com/yankeedemacedo/site-inspirado-serie-netflix"
+                target="_blank"
+                rel="noreferrer"
+                data-reveal
+                style="--delay: 200ms"
+              >
+                <span class="lab-top">
+                  <span class="lab-idx">06 //</span>
+                  <span class="lab-lang">HTML / CSS</span>
+                </span>
+                <h3>site-netflix</h3>
+                <p>HTML/CSS puro.</p>
+                <span class="lab-go">Abrir repositório <span aria-hidden="true">↗</span></span>
+              </a>
+
+              <a
+                class="lab-card"
+                href="https://github.com/yankeedemacedo/escultor"
+                target="_blank"
+                rel="noreferrer"
+                data-reveal
+                style="--delay: 240ms"
+              >
+                <span class="lab-top">
+                  <span class="lab-idx">07 //</span>
+                  <span class="lab-lang">Makefile</span>
+                </span>
+                <h3>escultor</h3>
+                <p>Estudos gerais.</p>
+                <span class="lab-go">Abrir repositório <span aria-hidden="true">↗</span></span>
+              </a>
+            </div>
+          </div>
+
+          <div class="archive-foot" data-reveal>
+            <span>Stack base // Python · Django · Node.js · React · Next.js · TypeScript · REST</span>
+            <a href="index.html">← Voltar para o portfólio IA</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div class="footer-brand">
+          <svg class="fox fox-sm" viewBox="0 0 48 48" aria-hidden="true"><use href="#fox-mark"></use></svg>
+          <p>Yankee de Macedo <span>AI // Systems</span></p>
+        </div>
+
+        <nav class="footer-links" aria-label="Links de contato">
+          <a href="mailto:yankeemauricio2@gmail.com">E-mail</a>
+          <a href="https://github.com/yankeedemacedo" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/yankeedemacedo/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="index.html">Portfólio IA ↗</a>
+        </nav>
+
+        <div class="footer-base">
+          <span>© <span data-year>2026</span> Yankee de Macedo</span>
+          <span>HTML / CSS / JS — GitHub Pages</span>
+        </div>
+      </div>
+
+      <svg class="fox footer-watermark" viewBox="0 0 48 48" aria-hidden="true">
+        <use href="#fox-mark"></use>
+      </svg>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

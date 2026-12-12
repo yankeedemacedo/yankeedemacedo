@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://yankeedemacedo.tech/sitemap.xml
